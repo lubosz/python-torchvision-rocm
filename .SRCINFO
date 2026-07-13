@@ -18,8 +18,7 @@ pkgbase = python-torchvision-rocm
 	depends = python-requests
 	depends = python-scipy
 	depends = python-sympy
-	depends = python-pytorch-rocm>=2.12.0
-	depends = python-pytorch-rocm<2.13.0
+	depends = python-pytorch-rocm
 	depends = ffmpeg
 	depends = libjpeg-turbo
 	depends = libpng

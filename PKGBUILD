@@ -27,8 +27,7 @@ depends=(
     python-requests
     python-scipy
     python-sympy
-    'python-pytorch-rocm>=2.12.0'
-    'python-pytorch-rocm<2.13.0'
+    python-pytorch-rocm
     ffmpeg
     libjpeg-turbo
     libpng
